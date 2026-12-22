@@ -1,0 +1,6 @@
+[2026-12-12 18:13:24] INFO  Application started.
+[2026-12-12 18:13:24] INFO  Loaded 6 task(s) from '/home/user/TaskTracker/TaskTracker/bin/Debug/net8.0/Data/tasks.json'.
+[2026-12-12 18:13:24] INFO  Task created: #7 'Crash on save' (Bug, Critical, due 2026-12-14, assigned to Hemant).
+[2026-12-12 18:13:24] INFO  Status updated: #7 'Crash on save' ToDo -> Done.
+[2026-12-12 18:13:24] INFO  Report exported to '/home/user/TaskTracker/TaskTracker/bin/Debug/net8.0/Data/report.csv' with 4 task(s).
+[2026-12-12 18:13:24] INFO  Application closed.

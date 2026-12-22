@@ -1,0 +1,66 @@
+[
+  {
+    "type": "standard",
+    "Id": 1,
+    "Title": "Set up project repository",
+    "Assignee": "Hemant",
+    "DueDate": "2026-12-01T00:00:00",
+    "Priority": "High",
+    "Status": "Done",
+    "CreatedOn": "2026-11-25T09:00:00"
+  },
+  {
+    "type": "bug",
+    "AffectedArea": "Login page",
+    "Id": 2,
+    "Title": "Fix login timeout error",
+    "Assignee": "Sara",
+    "DueDate": "2026-12-08T00:00:00",
+    "Priority": "Critical",
+    "Status": "InProgress",
+    "CreatedOn": "2026-11-28T10:30:00"
+  },
+  {
+    "type": "feature",
+    "StoryPoints": 5,
+    "Id": 3,
+    "Title": "Add CSV export",
+    "Assignee": "Ali",
+    "DueDate": "2026-12-15T00:00:00",
+    "Priority": "Medium",
+    "Status": "ToDo",
+    "CreatedOn": "2026-11-30T14:00:00"
+  },
+  {
+    "type": "standard",
+    "Id": 4,
+    "Title": "Write user guide",
+    "Assignee": "Maria",
+    "DueDate": "2026-12-18T00:00:00",
+    "Priority": "Low",
+    "Status": "ToDo",
+    "CreatedOn": "2026-12-01T11:15:00"
+  },
+  {
+    "type": "bug",
+    "AffectedArea": "Reports",
+    "Id": 5,
+    "Title": "Report shows wrong dates",
+    "Assignee": "Ali",
+    "DueDate": "2026-12-10T00:00:00",
+    "Priority": "High",
+    "Status": "ToDo",
+    "CreatedOn": "2026-12-02T16:45:00"
+  },
+  {
+    "type": "feature",
+    "StoryPoints": 8,
+    "Id": 6,
+    "Title": "Email reminders",
+    "Assignee": "Sara",
+    "DueDate": "2027-01-20T00:00:00",
+    "Priority": "Medium",
+    "Status": "ToDo",
+    "CreatedOn": "2026-12-05T09:20:00"
+  }
+]
