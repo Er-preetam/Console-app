@@ -36,8 +36,7 @@ public static class InputHelper
         while (true)
         {
             string text = ReadLine(prompt);
-            int value = int.Parse(text);
-            if (value >= min && value <= max)
+            if (int.TryParse(text, out int value) && value >= min && value <= max)
                 return value;
             ShowError($"Please enter a whole number from {min} to {max}.");
         }
