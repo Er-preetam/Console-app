@@ -47,7 +47,7 @@ public abstract class TaskItem
 
     /// <summary>A task is overdue if it is not done and its due date has passed.</summary>
     public bool IsOverdue(DateTime today) =>
-        DueDate.Date < today.Date;
+    Status != WorkStatus.Done && DueDate.Date < today.Date;
 
     /// <summary>A task is upcoming if it is not done and is due within the next <paramref name="days"/> days.</summary>
     public bool IsUpcoming(DateTime today, int days) =>
