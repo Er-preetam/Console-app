@@ -53,7 +53,7 @@ public abstract class TaskItem
     public bool IsUpcoming(DateTime today, int days) =>
         Status != WorkStatus.Done &&
         DueDate.Date >= today.Date &&
-        DueDate.Date < today.Date.AddDays(days);
+        DueDate.Date <= today.Date.AddDays(days);
 
     /// <summary>
     /// One-line description of the task. Subclasses override this to add
